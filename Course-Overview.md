@@ -16,7 +16,7 @@ This course introduces students to computer science. Students will design softwa
 
 ### TOPICS OF STUDY:
 
-Unit | Learning Goals | Time
+Unit | Overall Expectations | Time
 | :-------------: |-------------| :-----:|
 |Programming Concepts and Skills | demonstrate the ability to use different data types, including one-dimensional arrays, in computer programs; demonstrate the ability to use control structures and simple algorithms in computer programs; demonstrate the ability to use subprograms within computer programs; use proper code maintenance techniques and conventions when creating computer programs. | 30 h |
 |Software Development – Part 1 | use a variety of problem-solving strategies to solve different types of problems independently and as part of a team | 25 h |
