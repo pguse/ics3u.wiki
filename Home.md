@@ -2,5 +2,5 @@
 ***
 ## Course Information
 ***
-* [Course Overview](https://github.com/pguse/ics3u/blob/master/overview.md)
+* Course Overview
 * Learning Goals
