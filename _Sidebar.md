@@ -1,3 +1,3 @@
 ### Course Information
 ***
-* Course Outline
+* Course Overview
