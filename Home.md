@@ -2,5 +2,5 @@
 ***
 ## Course Information
 ***
-* Course Outline
+* [Course Overview](overview.md)
 * Learning Goals
