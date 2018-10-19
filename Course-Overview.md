@@ -4,7 +4,7 @@
 
 ### TEACHER:
 *	Mr. P. Guse,  B.Sc., M.Sc., B.Ed., OCT
-*	email: pguse@albertcollege.ca, phone:  613-885-0176
+*	email: pguse@albertcollege.ca
 
 ### TEXTBOOK & RESOURCES:
 
