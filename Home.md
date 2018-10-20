@@ -13,6 +13,10 @@
 * Exercises - Making Decisions
 * Exercises - Repetition
 
+### Understanding the Digital World
+
+* Hardware
+
 ## Notes
 * [Input/Output](https://github.com/pguse/ics3u/tree/master/notes/00%20-%20Input%20-%20Output)
 * [Working with Data](https://github.com/pguse/ics3u/tree/master/notes/00%20-%20Input%20-%20Output)
