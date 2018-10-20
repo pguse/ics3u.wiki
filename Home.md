@@ -6,4 +6,4 @@
 * Learning Goals
 
 ## Notes
-* [Input/Output - Keyboard](https://github.com/pguse/ics3u/wiki/Input-Output---Keyboard)
+* [Input/Output - Keyboard](https://github.com/pguse/ics3u/tree/master/notes/00%20-%20Input%20-%20Output)
