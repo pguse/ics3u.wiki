@@ -1,6 +1,6 @@
 <img align="left" src="https://github.com/pguse/ics3u/blob/master/crest.png">
 
-## Albert College Mathematics and Computer Studies Department 
+## Albert College Mathematics and Computer Studies 
 ### Grade 11 Introduction to Computer Science ~ ICS3U              
 
 <br>
