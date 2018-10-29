@@ -22,6 +22,7 @@
 * [Data Types and Variables](https://github.com/pguse/ics3u/tree/master/notes/00%20-%20Input%20-%20Output)
 * [Making Decisions](https://github.com/pguse/ics3u/tree/master/notes/02%20-%20Making%20Decisions)
 * [Repetition](https://github.com/pguse/ics3u/tree/master/notes/03%20-%20Repetition)
+* [Working with Strings]()
 * [Functions](https://github.com/pguse/ics3u/tree/master/notes/04%20-%20Functions)
 
 ## Resources
