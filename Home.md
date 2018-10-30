@@ -9,9 +9,9 @@
 
 ### Programming Concepts
 
-* [Exercises - Input-Output](https://github.com/pguse/ics3u/blob/master/exercises/00-input-output.md)
-* [Exercises - Making Decisions](https://github.com/pguse/ics3u/blob/master/exercises/01-making-decisions.md)
-* [Exercises - Repetition](https://github.com/pguse/ics3u/blob/master/exercises/02-repetition.md)
+* [Exercises - Input-Output](https://github.com/pguse/ics3u/tree/master/exercises/00-input-output)
+* [Exercises - Making Decisions](https://github.com/pguse/ics3u/blob/master/exercises/01-making-decisions)
+* [Exercises - Repetition](https://github.com/pguse/ics3u/blob/master/exercises/02-repetition)
 
 ### Understanding the Digital World
 
