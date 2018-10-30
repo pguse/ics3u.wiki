@@ -26,7 +26,12 @@
 * [Functions](https://github.com/pguse/ics3u/tree/master/notes/06%20-%20Functions)
 
 ## Resources
+
+You will need to install: 1st - Python3 and 2nd - Visual Studio Code in order to create your own Python programs and run them.  Click on the first two links below, in order to download and install the software for your Windows or Mac computer.
 * [Python 3](https://www.python.org/downloads/)
 * [Visual Studio Code](https://code.visualstudio.com/Download)
+
+The following resources take you in a step-by-step fashion through the basics of Python programming.  We will use the ***Snakify*** site to help introduce new concepts.  If you need additional explanations, in a video format, try the ***Python from Scratch*** course created by the University of Waterloo.
+
 * [Snakify](https://snakify.org/en/)
 * [Python from Scratch - Introductory Course](https://open.cs.uwaterloo.ca/python-from-scratch/)
