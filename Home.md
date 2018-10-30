@@ -27,7 +27,7 @@
 
 ## Resources
 
-You will need to install: 1st - Python3 and 2nd - Visual Studio Code in order to create your own Python programs and run them.  Click on the first two links below, in order to download and install the software for your Windows or Mac computer.
+You will need to install: **1st** - Python 3 and **2nd** - Visual Studio Code, in order to create your own Python programs and run them.  Click on the first two links below, in order to download and install the software for your Windows or Mac computer.
 * [Python 3](https://www.python.org/downloads/)
 * [Visual Studio Code](https://code.visualstudio.com/Download)
 
