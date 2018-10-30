@@ -10,7 +10,7 @@
 ### Programming Concepts
 
 * [Exercises - Input-Output](https://github.com/pguse/ics3u/blob/master/exercises/00-input-output.md)
-* [Exercises - Making Decisions](https://github.com/pguse/ics3u/new/master/exercises/01-making-decisions.md)
+* [Exercises - Making Decisions](https://github.com/pguse/ics3u/blob/master/exercises/01-making-decisions.md)
 * [Exercises - Repetition](https://github.com/pguse/ics3u/blob/master/exercises/02-repetition.md)
 
 ### Understanding the Digital World
