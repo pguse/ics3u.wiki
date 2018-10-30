@@ -23,7 +23,7 @@
 * [Making Decisions](https://github.com/pguse/ics3u/blob/master/notes/02%20-%20Making%20Decisions)
 * [Repetition](https://github.com/pguse/ics3u/tree/master/notes/03%20-%20Repetition)
 * [Working with Strings](https://github.com/pguse/ics3u/tree/master/notes/04-%20Strings)
-* [Functions](https://github.com/pguse/ics3u/tree/master/notes/04%20-%20Functions)
+* [Functions](https://github.com/pguse/ics3u/tree/master/notes/05%20-%20Functions)
 
 ## Resources
 * [Python 3](https://www.python.org/downloads/)
