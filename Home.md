@@ -10,7 +10,7 @@
 ### Programming Concepts
 
 * [Exercises - Input-Output](https://github.com/pguse/ics3u/tree/master/exercises/00-input-output)
-* [Exercises - Making Decisions](https://github.com/pguse/ics3u/blob/master/exercises/01-making-decisions)
+* [Exercises - Making Decisions](https://github.com/pguse/ics3u/tree/master/exercises/01%20-%20making-decisions)
 * [Exercises - Repetition](https://github.com/pguse/ics3u/blob/master/exercises/02-repetition)
 * [Exercises - Problems of the Week - Part 1](https://github.com/pguse/ics3u/tree/master/exercises/03%20-%20problems%20of%20the%20week%20-%20part%201)
 
