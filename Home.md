@@ -14,6 +14,7 @@
 * [Exercises - Repetition](https://github.com/pguse/ics3u/tree/master/exercises/02%20-%20repetition)
 * [Exercises - Problems of the Week - Part 1](https://github.com/pguse/ics3u/tree/master/exercises/03%20-%20problems%20of%20the%20week%20-%20part%201)
 * [Exercises - Working with the Turtle](https://github.com/pguse/ics3u/tree/master/exercises/04%20-%20working%20with%20the%20turtle)
+* [Exercises - Functions](https://github.com/pguse/ics3u/tree/master/exercises/05%20-%20functions)
 
 ### Understanding the Digital World
 
