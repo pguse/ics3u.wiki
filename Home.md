@@ -28,6 +28,7 @@
 * [Working with Strings](https://github.com/pguse/ics3u/tree/master/notes/05%20-%20Strings)
 * [Working with the Turtle](https://github.com/pguse/ics3u/tree/master/notes/06%20-%20Working%20with%20the%20Turtle)
 * [Functions](https://github.com/pguse/ics3u/tree/master/notes/07%20-%20Functions)
+* [Working with Lists]()
 
 ## Resources
 
