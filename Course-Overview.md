@@ -11,7 +11,7 @@
 
 ### TEXTBOOK & RESOURCES:
 
-*	On-line content:  http://moodle.albertcollege.ca
+*	On-line content:  http://classroom.google.com
 
 ### COURSE DESCRIPTION: 
 
