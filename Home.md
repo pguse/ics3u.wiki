@@ -28,6 +28,7 @@
 * [Working with the Turtle](https://github.com/pguse/ics3u/tree/master/notes/06%20-%20Working%20with%20the%20Turtle)
 * [Functions](https://github.com/pguse/ics3u/tree/master/notes/07%20-%20Functions)
 * [Working with Lists](https://github.com/pguse/ics3u/tree/master/notes/08%20-%20Lists)
+* [Building GUIs with guizero](https://github.com/pguse/ics3u/tree/master/notes/11%20-%20guizero)
 
 ## Resources
 
